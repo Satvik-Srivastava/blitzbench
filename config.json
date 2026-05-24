@@ -1,0 +1,7 @@
+{
+  "url": "https://jsonplaceholder.typicode.com/posts",
+  "requests": 200,
+  "concurrency": 10,
+  "rps": 50,
+  "timeout": "5s"
+}

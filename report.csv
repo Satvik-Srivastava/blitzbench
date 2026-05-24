@@ -1,0 +1,2 @@
+url,total,success,fail,duration,rps,avg_latency,p50,p95,p99
+https://jsonplaceholder.typicode.com/posts,50,50,0,419.491592ms,119.19,40.930164ms,35.7924ms,86.978951ms,87.120087ms

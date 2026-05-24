@@ -1,0 +1,12 @@
+{
+  "url": "",
+  "total_requests": 100,
+  "success": 0,
+  "fail": 100,
+  "duration": 1682695,
+  "rps": 59428.476343009286,
+  "avg_latency": 66652,
+  "p50_latency": 11383,
+  "p95_latency": 546722,
+  "p99_latency": 980176
+}

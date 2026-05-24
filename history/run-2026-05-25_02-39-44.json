@@ -1,0 +1,12 @@
+{
+  "url": "https://jsonplaceholder.typicode.com/posts",
+  "total_requests": 50,
+  "success": 50,
+  "fail": 0,
+  "duration": 419491592,
+  "rps": 119.19190027532184,
+  "avg_latency": 40930164,
+  "p50_latency": 35792400,
+  "p95_latency": 86978951,
+  "p99_latency": 87120087
+}

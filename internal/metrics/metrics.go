@@ -11,6 +11,7 @@ type Metrics struct {
 	Fail    int
 	Latencies []time.Duration
 	Mutex   sync.Mutex
+	Live chan string
 }
 
 func (m *Metrics) IncSuccess() {
@@ -31,4 +32,10 @@ func (m *Metrics) AddLatency(d time.Duration) {
 	m.Mutex.Lock()
 	m.Latencies = append(m.Latencies, d)
 	m.Mutex.Unlock()
+}
+
+func NewMetrics() *Metrics {
+	return &Metrics{
+		Live: make(chan string, 1000),
+	}
 }
