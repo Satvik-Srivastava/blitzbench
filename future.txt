@@ -1,0 +1,5 @@
+Phase 2.3 (UI upgrade)
+colorized output (green/red)
+progress bar during load test
+live RPS counter (like htop)
+animated dashboard
